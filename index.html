@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynasty | Joyería de Oro Laminado</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--royal:#16267A;--royal2:#1E329E;--gold:#C9A227;--cream:#F7F1E3;--cream2:#EFE7D3;--dark:#0F1B55}
+body{font-family:'Montserrat',sans-serif;background:var(--cream);color:#1a1a1a}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;color:var(--royal)}
+a{text-decoration:none}
+.top{background:var(--royal);color:var(--cream);text-align:center;padding:8px;font-size:12px;letter-spacing:1px}
+header{position:sticky;top:0;background:rgba(247,241,227,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:16px 5%;border-bottom:1px solid #ddd;z-index:10}
+.logo{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:var(--royal);letter-spacing:3px}
+.logo span{color:var(--gold)}
+nav a{margin:0 14px;color:var(--royal);font-size:13px;font-weight:500;letter-spacing:.5px}
+.btn{background:var(--royal);color:#fff;padding:12px 22px;border-radius:30px;font-size:13px;font-weight:600}
+.btn-gold{background:var(--gold);color:#fff}
+.hero{background:linear-gradient(135deg,#16267A 0%,#1E329E 55%,#0F1B55 100%);color:var(--cream);display:flex;flex-wrap:wrap;align-items:center;padding:70px 5%;gap:40px}
+.hero-text{flex:1;min-width:300px}
+.hero-text small{letter-spacing:3px;color:var(--gold);font-weight:600}
+.hero-text h1{font-size:64px;line-height:.95;color:var(--cream);margin:16px 0}
+.hero-text h1 i{color:var(--gold);font-weight:500}
+.hero-text p{line-height:1.7;opacity:.9;max-width:520px;margin-bottom:28px}
+.hero-img{flex:1;min-width:300px;text-align:center}
+.hero-img img{width:100%;max-width:480px;height:520px;object-fit:cover;border-radius:220px 220px 20px 20px;border:6px solid rgba(201,162,39,.7);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.badges{display:flex;gap:18px;margin-top:26px;flex-wrap:wrap;font-size:12px}
+.badges b{color:var(--gold)}
+section{padding:70px 5%}
+.center{text-align:center;max-width:700px;margin:0 auto 40px}
+.center small{letter-spacing:3px;color:var(--gold);font-weight:700}
+.center h2{font-size:46px;margin:10px 0}
+.center p{line-height:1.7;color:#555}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(22,38,122,.08);border:1px solid #eee}
+.card img{width:100%;height:280px;object-fit:cover}
+.card div{padding:20px}
+.card h3{font-size:26px}
+.card p{font-size:14px;line-height:1.6;color:#666;margin:8px 0 14px}
+.price{color:var(--royal);font-weight:700;font-size:18px}
+.price s{color:#999;font-size:14px}
+.why{background:var(--royal);color:var(--cream)}
+.why h2{color:var(--cream)}
+.why .grid{color:#222}
+.feature{background:var(--cream);padding:26px;border-radius:18px}
+.feature h3{font-size:24px;margin-bottom:8px}
+.feature p{font-size:14px;line-height:1.6;color:#555}
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center}
+.step{background:#fff;padding:28px;border-radius:18px;border-top:4px solid var(--gold)}
+.step span{font-size:36px;color:var(--gold);font-family:'Cormorant Garamond',serif}
+.testi{background:var(--cream2)}
+.quote{background:#fff;padding:26px;border-radius:18px;font-style:italic;line-height:1.7}
+.cta{background:linear-gradient(135deg,#16267A,#1E329E);color:var(--cream);text-align:center;border-radius:24px;padding:60px 20px;margin:0 5% 70px}
+.cta h2{color:var(--cream);font-size:52px}
+.cta p{margin:14px auto 28px;max-width:600px;line-height:1.7;opacity:.9}
+footer{background:#0F1B55;color:var(--cream);padding:40px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer a{color:var(--cream)}
+.float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 20px;border-radius:30px;font-weight:700;box-shadow:0 10px 25px rgba(0,0,0,.25);z-index:99}
+@media(max-width:700px){.hero-text h1{font-size:46px}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="top">ENVÍOS A TODO MÉXICO &nbsp;•&nbsp; ORO LAMINADO DE ALTA CALIDAD &nbsp;•&nbsp; GARANTÍA DYNASTY</div>
+<header>
+<div class="logo">DYNASTY<span>.</span></div>
+<nav><a href="#coleccion">Colección</a><a href="#porque">Por qué Dynasty</a><a href="#proceso">Cómo comprar</a><a href="#opiniones">Opiniones</a></nav>
+<a class="btn" href="https://wa.me/524426106230?text=Hola%20Dynasty,%20quiero%20cotizar%20una%20joya" target="_blank">WhatsApp</a>
+</header>
+
+<div class="hero">
+<div class="hero-text">
+<small>JOYERÍA DE ORO LAMINADO • LEÓN, GTO</small>
+<h1>Lujo que se siente.<br><i>Elegancia que se queda.</i></h1>
+<p>Cadenas, dijes y piezas de oro laminado con acabado fino, brillo de joyería de lujo y garantía real. Sin pagar precios de joyería de oro macizo.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a class="btn btn-gold" href="https://wa.me/524426106230?text=Hola%20Dynasty,%20quiero%20ver%20el%20catálogo" target="_blank">Ver Catálogo en WhatsApp</a>
+<a class="btn" style="background:transparent;border:1px solid #F7F1E3" href="#coleccion">Ver Colección ↓</a>
+</div>
+<div class="badges"><span><b>+500</b> Clientes felices</span><span><b>4.9 ★</b> Valoración</span><span><b>Garantía</b> en baño de oro</span></div>
+</div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=900&q=80" alt="Joyería Dynasty"></div>
+</div>
+
+<section id="coleccion">
+<div class="center"><small>COLECCIÓN DESTACADA</small><h2>Las piezas que más se venden</h2><p>Todo en oro laminado de alta calidad. Brillo intenso, no se despinta fácil y se ve como oro macizo.</p></div>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=800&q=80"><div><h3>Cadena Cubana + Dije San Benito</h3><p>La favorita. Eslabón cubano grueso con dije de San Benito detallado.</p><div class="price">$1,899 <s>$2,499</s></div><br><a class="btn" href="https://wa.me/524426106230?text=Hola,%20me%20interesa%20la%20Cubana%20+%20San%20Benito" target="_blank">Pedir por WhatsApp</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&q=80"><div><h3>Cadena Figaro</h3><p>Elegante y fina. Ideal para diario, no se enreda y combina con todo.</p><div class="price">$1,299 <s>$1,699</s></div><br><a class="btn" href="https://wa.me/524426106230?text=Hola,%20me%20interesa%20la%20Cadena%20Figaro" target="_blank">Pedir por WhatsApp</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=800&q=80"><div><h3>Dije Personalizado</h3><p>Tu nombre, tu fecha o tu foto en dije de oro laminado. Hecho para ti.</p><div class="price">Desde $999</div><br><a class="btn" href="https://wa.me/524426106230?text=Hola,%20quiero%20un%20dije%20personalizado" target="_blank">Cotizar</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610694955371-d4a3e0ce4b52?w=800&q=80"><div><h3>Set Dynasty - Cadena + Pulsera</h3><p>El set completo para verte de lujo. Cadena + pulsera a juego.</p><div class="price">$2,499 <s>$3,199</s></div><br><a class="btn" href="https://wa.me/524426106230?text=Hola,%20me%20interesa%20el%20Set%20Dynasty" target="_blank">Pedir por WhatsApp</a></div></div>
+</div>
+</section>
+
+<section id="porque" class="why">
+<div class="center"><small>POR QUÉ DYNASTY</small><h2 style="color:#F7F1E3">No es bisutería. Es Dynasty.</h2><p style="color:#EFE7D3">Cuidamos cada detalle para que tu pieza se vea cara, se sienta fina y te dure.</p></div>
+<div class="grid">
+<div class="feature"><h3>✦ Oro Laminado Premium</h3><p>Capa gruesa de oro laminado, no chapa delgada. Brillo y color que se mantienen con el cuidado correcto.</p></div>
+<div class="feature"><h3>✦ Acabado Fino</h3><p>Pulido a mano, cierres reforzados y dijes con grabado profundo. Se nota la calidad al tocarla.</p></div>
+<div class="feature"><h3>✦ Garantía Dynasty</h3><p>Si tu pieza llega con defecto de fabricación, te la cambiamos. Compra sin miedo.</p></div>
+<div class="feature"><h3>✦ Envíos a todo México</h3><p>Empaque de lujo, envío rastreable y entrega rápida. También entregas en León, Gto.</p></div>
+</div>
+</section>
+
+<section id="proceso">
+<div class="center"><small>CÓMO COMPRAR</small><h2>En 3 pasos tienes tu Dynasty</h2></div>
+<div class="process">
+<div class="step"><span>01</span><h3>Elige tu pieza</h3><p>Mándanos captura o pregunta por catálogo en WhatsApp.</p></div>
+<div class="step"><span>02</span><h3>Aparta / Paga</h3><p>Transferencia o depósito. Te confirmamos disponibilidad al momento.</p></div>
+<div class="step"><span>03</span><h3>Recibe tu joya</h3><p>Te la enviamos en empaque de lujo, lista para regalar o usar.</p></div>
+</div>
+</section>
+
+<section id="opiniones" class="testi">
+<div class="center"><small>OPINIONES REALES</small><h2>Los que ya son Dynasty</h2></div>
+<div class="grid">
+<div class="quote">"Se ve como de oro macizo, wey. Me preguntan donde la compré a cada rato. 100% recomendada."<br><br><b>— Diego G. • León</b></div>
+<div class="quote">"Pedí la cubana con San Benito y llegó súper rápido, con su cajita fina. Se ve de lujo."<br><br><b>— Karla M. • Querétaro</b></div>
+<div class="quote">"Ya es mi segunda compra. El brillo no se le quita y el trato por WhatsApp es de primera."<br><br><b>— Alexis R. • CDMX</b></div>
+</div>
+</section>
+
+<div class="cta">
+<h2>¿Ya sabes cuál quieres?</h2>
+<p>Escríbenos ahorita y te mandamos catálogo, precios y disponibilidad. Respondemos rápido.</p>
+<a class="btn btn-gold" style="padding:16px 32px;font-size:16px" href="https://wa.me/524426106230?text=Hola%20Dynasty,%20quiero%20el%20catálogo%20completo" target="_blank">💬 Pedir Catálogo por WhatsApp</a>
+<p style="margin-top:18px;font-size:13px">WhatsApp: 442 610 6230 • León, Guanajuato</p>
+</div>
+
+<footer>
+<div><div class="logo" style="color:#F7F1E3">DYNASTY<span>.</span></div><p style="font-size:13px;opacity:.8;margin-top:8px">Joyería de oro laminado. Lujo accesible.</p></div>
+<div><b>Colección</b><br><a href="#coleccion">Cadenas</a><br><a href="#coleccion">Dijes</a><br><a href="#coleccion">Sets</a></div>
+<div><b>Contacto</b><br><a href="https://wa.me/524426106230">WhatsApp: 442 610 6230</a><br>León, Guanajuato, MX</div>
+</footer>
+<a class="float" href="https://wa.me/524426106230?text=Hola%20Dynasty,%20quiero%20cotizar" target="_blank">WhatsApp 💬</a>
+</body>
+</html>
